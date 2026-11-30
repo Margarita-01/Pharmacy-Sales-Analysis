@@ -1,0 +1,11 @@
+TransactionID,Date,Drug Name,Category,Units Sold,UnitPriceINR,TotalRevenueINR,Store Location,Generic Status
+TXN-801,6/1/2026,Paracetamol 650mg,Analgesic,150,$15.00,"$2,250.00",Mumbai North,Generic
+TXN-802,6/1/2026,Amoxicillin 500mg,Antibiotic,45,$85.00,"$3,825.00",Delhi Central,Branded
+TXN-803,6/2/2026,Metformin 500mg,Antidiabetic,120,$25.00,"$3,000.00",Bangalore East,Generic
+TXN-804,6/2/2026,Atorvastatin 10mg,Cardiovascular,80,$110.00,"$8,800.00",Mumbai North,Branded
+TXN-805,6/3/2026,Pantoprazole 40mg,Gastrointestinal,95,$45.00,"$4,275.00",Hyderabad Central,Generic
+TXN-806,6/3/2026,Azithromycin 500mg,Antibiotic,60,$130.00,"$7,800.00",Delhi Central,Branded
+TXN-807,6/4/2026,Cetirizine 10mg,Antihistamine,200,$12.00,"$2,400.00",Bangalore East,Generic
+TXN-808,6/4/2026,Amlodipine 5mg,Cardiovascular,110,$30.00,"$3,300.00",Mumbai North,Generic
+TXN-809,6/5/2026,Ibuprofen 400mg,Analgesic,130,$22.00,"$2,860.00",Hyderabad Central,Generic
+TXN-810,6/5/2026,Vitamin D3 60k,Supplement,175,$90.00,"$15,750.00",Delhi Central,Branded
